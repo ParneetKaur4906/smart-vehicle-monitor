@@ -1,0 +1,29 @@
+# Virtual environment & Python cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local database & snapshots (private data)
+vehicles.db
+*.db
+*.sqlite
+*.sqlite3
+snapshots/
+
+# Model weights (too large for GitHub)
+models/*.pt
+*.pt
+*.pth
+*.onnx
+
+# Secrets & environment variables
+.env
+*.env
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
